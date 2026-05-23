@@ -1,4 +1,5 @@
 """
+Interface Segragation Principle
 This principle applies to interfaces and is similar to the Single Responsibility Principle,
 focusing on keeping interfaces specific and well-defined. It states that clients should not
 be forced to depend on methods that are irrelevant to them, avoiding unnecessary dependencies.

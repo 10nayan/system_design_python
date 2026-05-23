@@ -1,4 +1,5 @@
 """
+Liskov's Substitution Principle
 The principle was introduced by Barbara Liskov in 1987. According to this principle, "derived or child classes
  must be able to replace their base or parent classes". This ensures that any subclass can be used in place of
 its parent class without causing unexpected behavior in the program.
