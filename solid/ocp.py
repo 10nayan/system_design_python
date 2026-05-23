@@ -5,6 +5,7 @@ but closed for modification" which means you should be able to extend a class be
 
 from abc import ABC, abstractmethod
 
+
 class PaymentProcessor(ABC):
     @abstractmethod
     def process_payment(self, amount):

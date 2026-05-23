@@ -5,21 +5,26 @@ In other words, a class should have only one job or purpose within the software 
 https://www.geeksforgeeks.org/system-design/solid-principle-in-programming-understand-with-real-life-examples/
 """
 
+
 class BreadBaker:
     def bake_bread(self):
         print("Baking the bread..")
+
 
 class InventoryManager:
     def manage_inventory(self):
         print("Manageing inventory")
 
+
 class OrderSupplier:
     def supply_order(self):
         print("Supplying the order")
 
+
 class CustomerService:
     def service_customer(self):
         print("Servicing the customer")
+
 
 if __name__ == "__main__":
     baker = BreadBaker()
