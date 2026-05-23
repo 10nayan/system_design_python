@@ -15,9 +15,11 @@ class CreditCardPaymentProcessor(PaymentProcessor):
     def process_payment(self, amount):
         print(f"Processing payment of {amount} using credit card")
 
+
 class UPIPaymentProcessor(PaymentProcessor):
     def process_payment(self, amount):
         print(f"Processing payment of {amount} using UPI")
+
 
 if __name__ == "__main__":
     upi_payment_processor = UPIPaymentProcessor()
